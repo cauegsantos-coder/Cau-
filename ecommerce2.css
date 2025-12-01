@@ -1,0 +1,162 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f0f0; 
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+}
+
+.page-container {
+    width: 300px; 
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    position: relative; 
+}
+
+
+.header {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+.logo-small {
+    display: flex;
+    align-items: center;
+    margin-right: 20px;
+    font-size: 10px;
+    font-weight: bold;
+    color: #333;
+}
+
+.wings-icon {
+    display: flex;
+    margin-right: 5px;
+    transform: scale(0.5); 
+}
+
+.wing {
+    width: 10px;
+    height: 10px;
+    clip-path: polygon(0 50%, 100% 0, 100% 100%);
+    transform: rotate(-45deg);
+}
+
+.wing.green {
+    background-color: #8BC34A; 
+    transform: rotate(45deg) translateX(5px);
+}
+
+.wing.blue {
+    background-color: #2196F3; 
+    transform: rotate(-45deg) translateX(-5px);
+}
+
+.nav-links {
+    display: flex;
+    gap: 15px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-size: 14px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+
+.search-section {
+    padding: 10px;
+    background-color: #fff;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    padding: 8px 10px;
+    background-color: #f0f0f0; 
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.search-icon {
+    color: #333;
+    margin-right: 10px;
+    font-size: 16px;
+}
+
+.search-text {
+    color: #333;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+
+.main-content {
+    padding: 20px 10px;
+    flex-grow: 1;
+}
+
+.logo-main {
+    text-align: left;
+    margin-bottom: 30px;
+}
+
+.wings-icon-main {
+    display: flex;
+    justify-content: flex-start;
+    margin-bottom: 5px;
+    transform: scale(1.5); 
+    margin-left: 10px;
+}
+
+.logo-text-main {
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+    margin: 0;
+    line-height: 1;
+}
+
+.logo-subtitle {
+    font-size: 10px;
+    color: #666;
+    margin: 0;
+    line-height: 1;
+}
+
+
+.content-lines {
+    margin-top: 20px;
+}
+
+.line {
+    height: 10px;
+    background-color: #f0f0f0; 
+    margin-bottom: 10px;
+    border-radius: 2px;
+}
+
+.line:nth-child(odd) {
+    width: 90%; 
+}
+
+.line:nth-child(even) {
+    width: 80%;
+}
+
+
+.footer-block {
+    height: 100px;
+    background-color: #ccc; 
+    width: 100%;
+    margin-top: auto; 
+}
